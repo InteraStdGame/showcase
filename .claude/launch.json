@@ -4,7 +4,7 @@
     {
       "name": "studio-game",
       "runtimeExecutable": "python",
-      "runtimeArgs": ["-m", "http.server", "8123", "--directory", "studio-game"],
+      "runtimeArgs": ["-m", "http.server", "8123", "--directory", "."],
       "port": 8123
     }
   ]
